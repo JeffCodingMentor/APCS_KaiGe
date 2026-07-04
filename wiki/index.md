@@ -1,0 +1,149 @@
+# Index
+
+## Sources
+- [[wiki/sources/apcs-pass-rate-analysis-2026.md]] — 這次的APCS成績看比例蠻慘烈的，實作三級以上只有約20％
+- [[wiki/sources/camp-participation-value.md]] — 參加營隊很重要？從數據的角度來看學習歷程
+- [[wiki/sources/portfolio-efficiency-strategy.md]] — 如何一魚多吃的準備學習歷程？
+- [[wiki/sources/high-school-summer-plan.md]] — 準高中生該怎麼安排暑假?
+- [[wiki/sources/apcs-excess-screening-backdoor.md]] — 升大學電資科系有後門? APCS超額篩選!
+- [[wiki/sources/high-school-major-exploration.md]] — 高中生探索哪些科系最有利？
+- [[wiki/sources/middle-school-programming-guide.md]] — 國中生該如何學程式？給家長的具體建議
+- [[wiki/sources/top-ece-data-driven-strategy.md]] — 頂大電資有努力就有機會？從數據訂出有效升學戰略
+- [[wiki/sources/high-school-vs-vocational-ece.md]] — 會考成績不滿意，該選高中還是高職？
+- [[wiki/sources/humanities-career-outlook-and-im.md]] — 念文組出路好嗎？有個系待遇不錯，知道就是賺到
+- [[wiki/sources/ece-vs-medicine-career-path.md]] — 電資醫牙出路哪個好？頂標生該如何填志願
+- [[wiki/sources/stem-major-selection-tiers.md]] — 電資理工相關科系，大學志願該怎麼填
+- [[wiki/sources/life-goals-vs-early-retirement.md]] — 盡快賺很多的錢，早點退休？頂大資工可以不只是這樣
+- [[wiki/sources/google-career-certificates-value.md]] — 學習Google線上課程6個月，就能找到年薪百萬IT工作？還需要念大學嗎？
+- [[wiki/sources/ai-programming-vs-chef.md]] — AI會寫程式就不需要工程師？有了泡麵就不需要廚師？
+- [[wiki/sources/pharmacy-vs-medicine-ai-impact.md]] — 醫牙沒上，選藥學系輕鬆穩定？AI怎麼影響醫藥產業？
+- [[wiki/sources/backup-admission-strategy.md]] — 個人申請有備取就穩上！這間大學很特別
+- [[wiki/sources/student-admission-criteria.md]] — 愷哥收什麼樣的學生？
+- [[wiki/sources/comprehension-vs-execution-gap.md]] — 為什麼「看得懂卻不會寫」，APCS程式檢定考不過？
+- [[wiki/sources/programming-difficulty-analysis.md]] — 學程式不難，難的是...
+- [[wiki/sources/ece-faculty-size-impact.md]] — 電資教授數量影響有多大？四大院校哪所最強？考不到四大四中怎麼辦？
+- [[wiki/sources/college-portfolio-guidelines.md]] — 申請大學備審資料該怎麼寫？沒有成果只談興趣當然空泛
+- [[wiki/sources/university-vs-self-studying.md]] — 最頂尖的知識都在網路上了，還需要念大學嗎？
+- [[wiki/sources/apcs-role-and-admission-myths.md]] — APCS 4+4上台大資工？搞清楚APCS的作用
+- [[wiki/sources/class-mobility-and-major-choice.md]] — 窮人家的孩子該如何選科系？談六龜高中首位台大生
+- [[wiki/sources/study-strategy-vs-effort.md]] — 埋頭苦讀錯了嗎？策略比努力更重要
+- [[wiki/sources/apcs-course-introduction.md]] — 愷哥程式APCS班課程介紹與Q&A
+- [[wiki/sources/prestige-networking-myth.md]] — 窮人家孩子靠什麼翻身？「頂大人脈」不是你想的那樣！
+- [[wiki/sources/compound-interest-of-struggle.md]] — 吃苦的複利效應，升學路上多努力一點很划算
+- [[wiki/sources/salary-benchmark-vs-prestige.md]] — 學測後標待遇勝過頂標？該選系還是選校？
+- [[wiki/sources/grade-twelve-remedy.md]] — 高三下才想要充實審查資料申請大學？兩手空空能怎麼辦？
+- [[wiki/sources/portfolio-vs-essay-competition.md]] — 學習歷程不是作文比賽，家長代寫弊大於利
+- [[wiki/sources/freshman-programming-regret.md]] — 頂大新生後悔沒早學程式？高中生應提前一魚三吃
+- [[wiki/sources/ai-programming-vs-medicine.md]] — AI會寫程式了，讀資工不如讀醫科？
+- [[wiki/sources/freshman-career-prep.md]] — 準大學生該做什麼？只是埋頭苦讀你會後悔
+- [[wiki/sources/expanded-special-selection.md]] — 走特殊選才比學測簡單？教育部將擴大特殊選才名額
+- [[wiki/sources/special-selection-pathways.md]] — 想要特殊選才資訊科系，該走APCS、資訊學科競賽、資安競賽、科展？
+- [[wiki/sources/transfer-major-vs-graduate-exam.md]] — 頂大冷門拚轉系與後段電資拚洗研，哪條路更容易？
+- [[wiki/sources/apcs-and-security-admission.md]] — 頂大資工APCS組與資安組很好上，APCS實作三級就有？
+- [[wiki/sources/apcs-new-system-senior.md]] — APCS新制，對高三生極為有利？
+- [[wiki/sources/apcs-makeup-for-academic.md]] — 想要報資訊相關科系？學測不夠，APCS來湊！
+- [[wiki/sources/apcs-prep-duration.md]] — 學越久效果越差？該怎麼準備APCS程式檢測！
+- [[wiki/sources/apcs-college-mapping.md]] — 考APCS能上什麼大學？級分對照大攻略！
+- [[wiki/sources/autonomous-learning-game.md]] — 自主學習計畫能不能做遊戲？不如先考APCS
+- [[wiki/sources/hope-admission-ntu.md]] — 賀！翻轉人生，我的學生透過「希望入學」錄取台大資工系
+- [[wiki/sources/learning-coding-vs-apcs.md]] — 學程式跟學APCS有何不同？
+- [[wiki/sources/nctu-vs-nchu-admission.md]] — 交大資工比中興資工還好考？高中生該怎麼撿漏？
+- [[wiki/sources/apcs-excess-screening.md]] — 輕鬆上台科北科，「APCS超額篩選」高中高職都適用！
+- [[wiki/sources/syntax-vs-logic.md]] — 學程式難在哪裡？搞懂不到50個語法就夠了
+- [[wiki/sources/ai-programming-value.md]] — AI時代學程式無用？剛好相反，不學可惜！
+- [[wiki/sources/apcs-level-3-sufficiency.md]] — 「老師，APCS實作三級真的夠嗎？感覺沒有很難啊！」
+- [[wiki/sources/apcs-difficulty-benchmark.md]] — APCS能有多難？看看自己同學就知道了
+- [[wiki/sources/ai-impact-on-cs.md]] — 「AI會寫程式，資工系都將失業！」與「AI改變世界，資工系最有前途！」誰對？
+- [[wiki/sources/why-no-cpp.md]] — 為什麼我不教C++？學Python考APCS更有利
+- [[wiki/sources/why-apcs-level-3.md]] — 為什麼是APCS實作三級，其他的不好嗎？
+- [[wiki/sources/what-is-apcs-exam.md]] — 什麼是APCS程式檢定？一文快速了解
+- [[wiki/sources/cs-special-selection.md]] — 資工系特殊選才是怎麼回事？還是先考APCS吧！
+- [[wiki/sources/college-strategy-allocation.md]] — 想要考上好大學，高中生該怎麼戰略分配？
+- [[wiki/sources/choose-humanities-for-star.md]] — 選文組為繁星？文理均衡的高中生該如何選組
+- [[wiki/sources/read-cs-talent.md]] — 讀資工系很吃天份？我適合唸資訊相關科系嗎？
+
+## Entities
+- [[wiki/entities/gept.md]] — 全民英語能力檢定測驗 (GEPT)
+- [[wiki/entities/wu-bang-yi.md]] — 吳邦一
+- [[wiki/entities/code1.md]] — Code1 程式練習系統
+- [[wiki/entities/nctu.md]] — 國立陽明交通大學
+- [[wiki/entities/ntu.md]] — 國立臺灣大學
+- [[wiki/entities/apcs.md]] — APCS 大學程式先修檢測
+- [[wiki/entities/kaige.md]] — 愷哥
+
+## Concepts
+- [[wiki/concepts/hope-admission.md]] — 希望入學
+- [[wiki/concepts/ai-impact-career.md]] — AI對職涯之影響
+- [[wiki/concepts/graduate-school-laundering.md]] — 研究所考試
+- [[wiki/concepts/apcs-group.md]] — APCS組
+- [[wiki/concepts/learning-portfolio.md]] — 學習歷程檔案
+- [[wiki/concepts/special-selection.md]] — 特殊選才
+- [[wiki/concepts/college-admissions.md]] — 大學多元入學管道
+- [[wiki/concepts/python-vs-cpp.md]] — Python 與 C++ 的選擇
+- [[wiki/concepts/major-over-school.md]] — 選系不選校
+- [[wiki/concepts/apcs-level-3.md]] — APCS 實作三級
+
+## Synthesis
+- [[wiki/synthesis/apcs-admission-guide.md]] — APCS 升學指南與核心觀念整理
+
+## Raw
+- [[wiki/raw/準高中生該怎麼安排暑假.md]] — 準高中生該怎麼安排暑假?
+- [[wiki/raw/高中生APCS程式教育 升大學電資科系有後門 Facebook.md]] — 高中生APCS程式教育 | # 升大學電資科系有後門 | Facebook
+- [[wiki/raw/什麼是APCS程式檢定？一文快速了解.md]] — 什麼是APCS程式檢定？一文快速了解
+- [[wiki/raw/想要考上好大學，高中生該怎麼戰略分配？.md]] — 想要考上好大學，高中生該怎麼戰略分配？
+- [[wiki/raw/讀資工系很吃天份？我適合唸資訊相關科系嗎？.md]] — 讀資工系很吃天份？我適合唸資訊相關科系嗎？
+- [[wiki/raw/資工系特殊選才是怎麼回事？還是先考APCS吧！.md]] — 資工系特殊選才是怎麼回事？還是先考APCS吧！
+- [[wiki/raw/選文組為繁星？文理均衡的高中生該如何選組.md]] — 選文組為繁星？文理均衡的高中生該如何選組
+- [[wiki/raw/為什麼是APCS實作三級，其他的不好嗎？.md]] — 為什麼是APCS實作三級，其他的不好嗎？
+- [[wiki/raw/為什麼我不教C++？學Python考APCS更有利.md]] — 為什麼我不教C++？學Python考APCS更有利
+- [[wiki/raw/「AI會寫程式，資工系都將失業！」與「AI改變世界，資工系最有前途！」誰對？.md]] — 「AI會寫程式，資工系都將失業！」與「AI改變世界，資工系最有前途！」誰對？
+- [[wiki/raw/APCS能有多難？看看自己同學就知道了.md]] — APCS能有多難？看看自己同學就知道了
+- [[wiki/raw/「老師，APCS實作三級真的夠嗎？感覺沒有很難啊！.md]] — 「老師，APCS實作三級真的夠嗎？感覺沒有很難啊！」
+- [[wiki/raw/AI時代學程式無用？剛好相反，不學可惜！.md]] — AI時代學程式無用？剛好相反，不學可惜！
+- [[wiki/raw/學程式難在哪裡？搞懂不到50個語法就夠了.md]] — 學程式難在哪裡？搞懂不到50個語法就夠了
+- [[wiki/raw/輕鬆上台科北科，「APCS超額篩選」高中高職都適用！.md]] — 輕鬆上台科北科，「APCS超額篩選」高中高職都適用！
+- [[wiki/raw/愷哥程式APCS班課程介紹.md]] — 愷哥程式APCS班課程介紹
+- [[wiki/raw/交大資工比中興資工還好考？高中生該怎麼撿漏？.md]] — 交大資工比中興資工還好考？高中生該怎麼撿漏？
+- [[wiki/raw/學程式跟學APCS有何不同？.md]] — 學程式跟學APCS有何不同？
+- [[wiki/raw/賀！翻轉人生，我的學生透過「希望入學」錄取台大資工系.md]] — 賀！翻轉人生，我的學生透過「希望入學」錄取台大資工系
+- [[wiki/raw/自主學習計畫能不能做遊戲？不如先考APCS.md]] — 自主學習計畫能不能做遊戲？不如先考APCS
+- [[wiki/raw/考APCS能上什麼大學？級分對照大攻略！.md]] — 考APCS能上什麼大學？級分對照大攻略！
+- [[wiki/raw/學越久效果越差？該怎麼準備APCS程式檢測！.md]] — 學越久效果越差？該怎麼準備APCS程式檢測！
+- [[wiki/raw/想要報資訊相關科系？學測不夠，APCS來湊！.md]] — 想要報資訊相關科系？學測不夠，APCS來湊！
+- [[wiki/raw/APCS新制，對高三生極為有利？.md]] — APCS新制，對高三生極為有利？
+- [[wiki/raw/頂大資工APCS組與資安組很好上，APCS實作三級就有？.md]] — 頂大資工APCS組與資安組很好上，APCS實作三級就有？
+- [[wiki/raw/頂大冷門拚轉系與後段電資拚洗研，哪條路更容易？.md]] — 頂大冷門拚轉系與後段電資拚洗研，哪條路更容易？
+- [[wiki/raw/想要特殊選才資訊科系，該走APCS、資訊學科競賽、資安競賽、科展？.md]] — 想要特殊選才資訊科系，該走APCS、資訊學科競賽、資安競賽、科展？
+- [[wiki/raw/走特殊選才比學測簡單？教育部將擴大特殊選才名額.md]] — 走特殊選才比學測簡單？教育部將擴大特殊選才名額
+- [[wiki/raw/準大學生該做什麼？只是埋頭苦讀你會後悔.md]] — 準大學生該做什麼？只是埋頭苦讀你會後悔
+- [[wiki/raw/AI會寫程式了，讀資工不如讀醫科？.md]] — AI會寫程式了，讀資工不如讀醫科？
+- [[wiki/raw/頂大新生後悔沒早學程式？高中生應提前一魚三吃.md]] — 頂大新生後悔沒早學程式？高中生應提前一魚三吃
+- [[wiki/raw/學習歷程不是作文比賽，家長代寫弊大於利.md]] — 學習歷程不是作文比賽，家長代寫弊大於利
+
+- [[wiki/raw/高三下才想要充實審查資料申請大學？兩手空空能怎麼辦？.md]] — 高三下才想要充實審查資料申請大學？兩手空空能怎麼辦？
+- [[wiki/raw/學測後標待遇勝過頂標？該選系還是選校？.md]] — 學測後標待遇勝過頂標？該選系還是選校？
+- [[wiki/raw/吃苦的複利效應，升學路上多努力一點很划算.md]] — 吃苦的複利效應，升學路上多努力一點很划算
+- [[wiki/raw/窮人家孩子靠什麼翻身？「頂大人脈」不是你想的那樣！.md]] — 窮人家孩子靠什麼翻身？「頂大人脈」不是你想的那樣！
+- [[wiki/raw/埋頭苦讀錯了嗎？策略比努力更重要.md]] — 埋頭苦讀錯了嗎？策略比努力更重要
+- [[wiki/raw/窮人家的孩子該如何選科系？談六龜高中首位台大生.md]] — 窮人家的孩子該如何選科系？談六龜高中首位台大生
+- [[wiki/raw/APCS 4+4上台大資工？搞清楚APCS的作用.md]] — APCS 4+4上台大資工？搞清楚APCS的作用
+- [[wiki/raw/最頂尖的知識都在網路上了，還需要念大學嗎？.md]] — 最頂尖的知識都在網路上了，還需要念大學嗎？
+- [[wiki/raw/申請大學備審資料該怎麼寫？沒有成果只談興趣當然空泛.md]] — 申請大學備審資料該怎麼寫？沒有成果只談興趣當然空泛
+- [[wiki/raw/電資教授數量影響有多大？四大院校哪所最強？考不到四大四中怎麼辦？.md]] — 電資教授數量影響有多大？四大院校哪所最強？考不到四大四中怎麼辦？
+- [[wiki/raw/學程式不難，難的是...md]] — 學程式不難，難的是...
+- [[wiki/raw/為什麼「看得懂卻不會寫」，APCS程式檢定考不過？.md]] — 為什麼「看得懂卻不會寫」，APCS程式檢定考不過？
+- [[wiki/raw/愷哥收什麼樣的學生？.md]] — 愷哥收什麼樣的學生？
+- [[wiki/raw/個人申請有備取就穩上！這間大學很特別.md]] — 個人申請有備取就穩上！這間大學很特別
+- [[wiki/raw/醫牙沒上，選藥學系輕鬆穩定？AI怎麼影響醫藥產業？.md]] — 醫牙沒上，選藥學系輕鬆穩定？AI怎麼影響醫藥產業？
+- [[wiki/raw/AI會寫程式就不需要工程師有了泡麵就不需要廚師.md]] — AI會寫程式就不需要工程師？有了泡麵就不需要廚師？
+- [[wiki/raw/學習Google線上課程6個月，就能找到年薪百萬IT工作？還需要念大學嗎.md]] — 學習Google線上課程6個月，就能找到年薪百萬IT工作？還需要念大學嗎？
+- [[wiki/raw/盡快賺很多的錢，早點退休頂大資工可以不只是這樣.md]] — 盡快賺很多的錢，早點退休？頂大資工可以不只是這樣
+- [[wiki/raw/電資理工相關科系，大學志願該怎麼填.md]] — 電資/理工/商管相關科系，大學志願該怎麼填
+- [[wiki/raw/電資醫牙出路哪個好頂標生該如何填志願.md]] — 電資/醫牙出路哪個好？頂標生該如何填志願
+- [[wiki/raw/念文組出路好嗎？有個系待遇不錯，知道就是賺到.md]] — 念文組出路好嗎？有個系待遇不錯，知道就是賺到
+- [[wiki/raw/會考成績不滿意，該選高中還是高職？.md]] — 會考成績不滿意，該選高中還是高職？
+- [[wiki/raw/頂大電資有努力就有機會？從數據訂出有效升學戰略.md]] — 頂大電資有努力就有機會？從數據訂出有效升學戰略
+- [[wiki/raw/國中生該如何學程式？給家長的具體建議.md]] — 國中生該如何學程式？給家長的具體建議
+- [[wiki/raw/高中生探索哪些科系最有利？.md]] — 高中生探索哪些科系最有利？
+
+

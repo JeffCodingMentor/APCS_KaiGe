@@ -1,0 +1,17 @@
+# Obsidian 視窗佈局與本地操作狀態
+wiki/.obsidian/workspace.json
+wiki/.obsidian/workspace-mobile.json
+
+# 爬蟲產生的原始 JSON 暫存檔
+fb_extracted_*.json
+
+# Python 執行快取
+**/__pycache__/
+**/*.pyc
+
+# 系統檔案
+.DS_Store
+Thumbs.db
+
+# AI Agent 相關設定與技能腳本
+.agents/
