@@ -2,11 +2,6 @@
 title: 「AI會寫程式，資工系都將失業！」與「AI改變世界，資工系最有前途！」誰對？
 created: '2026-07-04'
 updated: '2026-07-04'
-tags:
-  - source
-  - ai-trends
-  - cs-career
-source: https://www.facebook.com/groups/apcs1/posts/1777564150337962/
 ---
 
 此頁面為 [[kaige|愷哥]] 所撰寫之 Facebook 貼文《「AI會寫程式，資工系都將失業！」與「AI改變世界，資工系最有前途！」誰對？》的知識摘要與導讀。
@@ -19,4 +14,4 @@ source: https://www.facebook.com/groups/apcs1/posts/1777564150337962/
 ### 知識關聯
 - 關聯人/組織：[[kaige|愷哥]]
 - 關聯概念：[[major-over-school|選系不選校]]
-- 原始資料：[raw 檔案](file:///D:/Jeff/myStudy/OBSD/APCS/wiki/raw/「AI會寫程式，資工系都將失業！」與「AI改變世界，資工系最有前途！」誰對？.md)
+- 原始資料：[[raw/「AI會寫程式，資工系都將失業！」與「AI改變世界，資工系最有前途！」誰對？|raw 檔案]]

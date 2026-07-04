@@ -2,11 +2,6 @@
 title: 資工系特殊選才是怎麼回事？還是先考APCS吧！
 created: '2026-07-04'
 updated: '2026-07-04'
-tags:
-  - source
-  - special-selection
-  - cs-admission
-source: https://www.facebook.com/groups/apcs1/posts/1773848934042817/
 ---
 
 此頁面為 [[kaige|愷哥]] 所撰寫之 Facebook 貼文《資工系特殊選才是怎麼回事？還是先考APCS吧！》的知識摘要與導讀。
@@ -20,4 +15,4 @@ source: https://www.facebook.com/groups/apcs1/posts/1773848934042817/
 ### 知識關聯
 - 關聯人/組織：[[kaige|愷哥]]
 - 關聯概念：[[college-admissions|特殊選才]]、[[apcs-level-3|實作三/四/五級]]
-- 原始資料：[raw 檔案](file:///D:/Jeff/myStudy/OBSD/APCS/wiki/raw/資工系特殊選才是怎麼回事？還是先考APCS吧！.md)
+- 原始資料：[[raw/資工系特殊選才是怎麼回事？還是先考APCS吧！|raw 檔案]]

@@ -2,11 +2,6 @@
 title: 電資教授數量影響有多大？四大院校哪所最強？考不到四大四中怎麼辦？
 created: '2026-07-04'
 updated: '2026-07-04'
-tags:
-  - source
-  - faculty-size
-  - ece-admission
-source: https://www.apcs.cc/2024/07/blog-post.html
 ---
 
 此頁面為 [[kaige|愷哥]] 所撰寫之網誌文章《電資教授數量影響有多大？四大院校哪所最強？考不到四大四中怎麼辦？》的知識摘要與導讀。
@@ -18,4 +13,4 @@ source: https://www.apcs.cc/2024/07/blog-post.html
 
 ### 知識關聯
 - 關聯人/組織：[[kaige|愷哥]]
-- 原始資料：[raw 檔案](file:///D:/Jeff/myStudy/OBSD/APCS/wiki/raw/電資教授數量影響有多大？四大院校哪所最強？考不到四大四中怎麼辦？.md)
+- 原始資料：[[raw/電資教授數量影響有多大？四大院校哪所最強？考不到四大四中怎麼辦？|raw 檔案]]

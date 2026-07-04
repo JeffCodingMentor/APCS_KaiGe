@@ -2,11 +2,6 @@
 title: 頂大電資有努力就有機會？從數據訂出有效升學戰略
 created: '2026-07-04'
 updated: '2026-07-04'
-tags:
-  - source
-  - ece-admission
-  - data-strategy
-source: https://www.apcs.cc/2025/07/blog-post.html
 ---
 
 此頁面為 [[kaige|愷哥]] 所撰寫之網誌文章《頂大電資有努力就有機會？從數據訂出有效升學戰略》的知識摘要與導讀。
@@ -19,4 +14,4 @@ source: https://www.apcs.cc/2025/07/blog-post.html
 ### 知識關聯
 - 關聯人/組織：[[kaige|愷哥]]
 - 關聯概念：[[apcs|APCS]]、[[apcs-level-3|實作三級]]、[[special-selection|特殊選才]]
-- 原始資料：[raw 檔案](file:///D:/Jeff/myStudy/OBSD/APCS/wiki/raw/頂大電資有努力就有機會？從數據訂出有效升學戰略.md)
+- 原始資料：[[raw/頂大電資有努力就有機會？從數據訂出有效升學戰略|raw 檔案]]

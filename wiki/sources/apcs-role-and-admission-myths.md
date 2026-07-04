@@ -2,11 +2,6 @@
 title: APCS 4+4上台大資工？搞清楚APCS的作用
 created: '2026-07-04'
 updated: '2026-07-04'
-tags:
-  - source
-  - apcs-admission
-  - admission-myths
-source: https://www.apcs.cc/2024/11/apcs-44apcs.html
 ---
 
 此頁面為 [[kaige|愷哥]] 所撰寫之網誌文章《APCS 4+4上台大資工？搞清楚APCS的作用》的知識摘要與導讀。
@@ -19,4 +14,4 @@ source: https://www.apcs.cc/2024/11/apcs-44apcs.html
 ### 知識關聯
 - 關聯人/組織：[[kaige|愷哥]]
 - 關聯概念：[[apcs|APCS]]
-- 原始資料：[raw 檔案](file:///D:/Jeff/myStudy/OBSD/APCS/wiki/raw/APCS 4+4上台大資工？搞清楚APCS的作用.md)
+- 原始資料：[[raw/APCS 4+4上台大資工？搞清楚APCS的作用|raw 檔案]]

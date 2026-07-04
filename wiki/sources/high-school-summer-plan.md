@@ -2,11 +2,6 @@
 title: 準高中生該怎麼安排暑假？
 created: '2026-07-04'
 updated: '2026-07-04'
-tags:
-  - source
-  - summer-plan
-  - freshman-guide
-source: https://www.facebook.com/share/p/1D2iqo4AJ5/
 ---
 
 此頁面為 [[kaige|愷哥]] 所撰寫之臉書文章《準高中生該怎麼安排暑假？》的知識摘要與導讀。
@@ -23,4 +18,4 @@ source: https://www.facebook.com/share/p/1D2iqo4AJ5/
 ### 知識關聯
 - 關聯人/組織：[[kaige|愷哥]]
 - 關聯概念：[[apcs|APCS]]、[[learning-portfolio|學習歷程]]、[[college-admissions|大學多元入學管道]]
-- 原始資料：[raw 檔案](file:///D:/Jeff/myStudy/OBSD/APCS/wiki/raw/準高中生該怎麼安排暑假.md)
+- 原始資料：[[raw/準高中生該怎麼安排暑假|raw 檔案]]

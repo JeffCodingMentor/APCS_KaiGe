@@ -2,11 +2,6 @@
 title: 高中生探索哪些科系最有利？
 created: '2026-07-04'
 updated: '2026-07-04'
-tags:
-  - source
-  - college-exploration
-  - major-selection
-source: https://www.facebook.com/share/p/1F5YnWa3GU/
 ---
 
 此頁面為 [[kaige|愷哥]] 針對高中生選填志願之臉書貼文《高中生探索哪些科系最有利？》的知識摘要與導讀。
@@ -22,4 +17,4 @@ source: https://www.facebook.com/share/p/1F5YnWa3GU/
 ### 知識關聯
 - 關聯人/組織：[[kaige|愷哥]]
 - 關聯概念：[[apcs|APCS]]、[[learning-portfolio|學習歷程檔案]]
-- 原始資料：[raw 檔案](file:///D:/Jeff/myStudy/OBSD/APCS/wiki/raw/高中生探索哪些科系最有利？.md)
+- 原始資料：[[raw/高中生探索哪些科系最有利？|raw 檔案]]

@@ -2,11 +2,6 @@
 title: 國中生該如何學程式？給家長的具體建議
 created: '2026-07-04'
 updated: '2026-07-04'
-tags:
-  - source
-  - middle-school
-  - scratch-education
-source: https://www.facebook.com/share/p/18r1TtKaxy/
 ---
 
 此頁面為 [[kaige|愷哥]] 針對家長詢問之臉書貼文《國中生該如何學程式？給家長的具體建議》的知識摘要與導讀。
@@ -19,4 +14,4 @@ source: https://www.facebook.com/share/p/18r1TtKaxy/
 ### 知識關聯
 - 關聯人/組織：[[kaige|愷哥]]
 - 關聯概念：[[apcs|APCS]]
-- 原始資料：[raw 檔案](file:///D:/Jeff/myStudy/OBSD/APCS/wiki/raw/國中生該如何學程式？給家長的具體建議.md)
+- 原始資料：[[raw/國中生該如何學程式？給家長的具體建議|raw 檔案]]

@@ -2,11 +2,6 @@
 title: 愷哥收什麼樣的學生？
 created: '2026-07-04'
 updated: '2026-07-04'
-tags:
-  - source
-  - admission-criteria
-  - age-limitation
-source: https://www.apcs.cc/2025/05/blog-post.html
 ---
 
 此頁面為 [[kaige|愷哥]] 所撰寫之網誌文章《愷哥收什麼樣的學生？》的知識摘要與導讀。
@@ -20,4 +15,4 @@ source: https://www.apcs.cc/2025/05/blog-post.html
 ### 知識關聯
 - 關聯人/組織：[[kaige|愷哥]]、[[code1|Code1 程式練習系統]]
 - 關聯概念：[[apcs|APCS]]、[[apcs-level-3|實作三級]]
-- 原始資料：[raw 檔案](file:///D:/Jeff/myStudy/OBSD/APCS/wiki/raw/愷哥收什麼樣的學生？.md)
+- 原始資料：[[raw/愷哥收什麼樣的學生？|raw 檔案]]

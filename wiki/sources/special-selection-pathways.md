@@ -2,11 +2,6 @@
 title: 想要特殊選才資訊科系，該走APCS、資訊學科競賽、資安競賽、科展？
 created: '2026-07-04'
 updated: '2026-07-04'
-tags:
-  - source
-  - special-selection
-  - pathway-comparison
-source: https://www.apcs.cc/2025/12/apcs.html
 ---
 
 此頁面為 [[kaige|愷哥]] 所撰寫之網誌文章《想要特殊選才資訊科系，該走APCS、資訊學科競賽、資安競賽、科展？》的知識摘要與導讀。
@@ -22,4 +17,4 @@ source: https://www.apcs.cc/2025/12/apcs.html
 ### 知識關聯
 - 關聯人/組織：[[kaige|愷哥]]
 - 關聯概念：[[apcs|APCS]]、[[apcs-level-3|實作三級]]
-- 原始資料：[raw 檔案](file:///D:/Jeff/myStudy/OBSD/APCS/wiki/raw/想要特殊選才資訊科系，該走APCS、資訊學科競賽、資安競賽、科展？.md)
+- 原始資料：[[raw/想要特殊選才資訊科系，該走APCS、資訊學科競賽、資安競賽、科展？|raw 檔案]]

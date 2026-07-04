@@ -2,12 +2,6 @@
 title: 頂大資工APCS組與資安組很好上，APCS實作三級就有？
 created: '2026-07-04'
 updated: '2026-07-04'
-tags:
-  - source
-  - apcs-group
-  - security-group
-  - admission-rates
-source: https://www.apcs.cc/2025/04/apcsa.html
 ---
 
 此頁面為 [[kaige|愷哥]] 所撰寫之網誌文章《頂大資工APCS組與資安組很好上，APCS實作三級就有？》的知識摘要與導讀。
@@ -19,4 +13,4 @@ source: https://www.apcs.cc/2025/04/apcsa.html
 ### 知識關聯
 - 關聯人/組織：[[kaige|愷哥]]
 - 關聯概念：[[apcs|APCS]]、[[apcs-level-3|實作三級]]、[[college-admissions|大學多元入學管道]]
-- 原始資料：[raw 檔案](file:///D:/Jeff/myStudy/OBSD/APCS/wiki/raw/頂大資工APCS組與資安組很好上，APCS實作三級就有？.md)
+- 原始資料：[[raw/頂大資工APCS組與資安組很好上，APCS實作三級就有？|raw 檔案]]

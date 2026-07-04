@@ -2,11 +2,6 @@
 title: 選文組為繁星？文理均衡的高中生該如何選組
 created: '2026-07-04'
 updated: '2026-07-04'
-tags:
-  - source
-  - major-selection
-  - career-compensation
-source: https://www.facebook.com/groups/apcs1/posts/1781008996660144/
 ---
 
 此頁面為 [[kaige|愷哥]] 所撰寫之 Facebook 貼文《選文組為繁星？文理均衡的高中生該如何選組》的知識摘要與導讀。
@@ -19,4 +14,4 @@ source: https://www.facebook.com/groups/apcs1/posts/1781008996660144/
 ### 知識關聯
 - 關聯人/組織：[[kaige|愷哥]]
 - 關聯概念：[[major-over-school|選系不選校]]、[[college-admissions|繁星推薦]]
-- 原始資料：[raw 檔案](file:///D:/Jeff/myStudy/OBSD/APCS/wiki/raw/選文組為繁星？文理均衡的高中生該如何選組.md)
+- 原始資料：[[raw/選文組為繁星？文理均衡的高中生該如何選組|raw 檔案]]

@@ -2,11 +2,6 @@
 title: 學程式不難，難的是...
 created: '2026-07-04'
 updated: '2026-07-04'
-tags:
-  - source
-  - computational-thinking
-  - learning-experience
-source: https://www.apcs.cc/2026/06/blog-post_21.html
 ---
 
 此頁面為 [[kaige|愷哥]] 所撰寫之網誌文章《學程式不難，難的是...》的知識摘要與導讀。
@@ -19,4 +14,4 @@ source: https://www.apcs.cc/2026/06/blog-post_21.html
 ### 知識關聯
 - 關聯人/組織：[[kaige|愷哥]]
 - 關聯概念：[[apcs|APCS]]、[[apcs-level-3|實作三級]]、[[learning-portfolio|學習歷程檔案]]
-- 原始資料：[raw 檔案](file:///D:/Jeff/myStudy/OBSD/APCS/wiki/raw/學程式不難，難的是...md)
+- 原始資料：[[raw/學程式不難，難的是..|raw 檔案]]

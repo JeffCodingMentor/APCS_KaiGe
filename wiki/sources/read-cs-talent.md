@@ -2,11 +2,6 @@
 title: 讀資工系很吃天份？我適合唸資訊相關科系嗎？
 created: '2026-07-04'
 updated: '2026-07-04'
-tags:
-  - source
-  - cs-suitability
-  - apcs-evaluation
-source: https://www.facebook.com/groups/apcs1/posts/1782303706530673/
 ---
 
 此頁面為 [[kaige|愷哥]] 所撰寫之 Facebook 貼文《讀資工系很吃天份？我適合唸資訊相關科系嗎？》的知識摘要與導讀。
@@ -19,4 +14,4 @@ source: https://www.facebook.com/groups/apcs1/posts/1782303706530673/
 ### 知識關聯
 - 關聯人/組織：[[kaige|愷哥]]
 - 關聯概念：[[apcs|APCS]]、[[apcs-level-3|實作二級與三級]]
-- 原始資料：[raw 檔案](file:///D:/Jeff/myStudy/OBSD/APCS/wiki/raw/讀資工系很吃天份？我適合唸資訊相關科系嗎？.md)
+- 原始資料：[[raw/讀資工系很吃天份？我適合唸資訊相關科系嗎？|raw 檔案]]

@@ -2,11 +2,6 @@
 title: APCS能有多難？看看自己同學就知道了
 created: '2026-07-04'
 updated: '2026-07-04'
-tags:
-  - source
-  - apcs
-  - level-difficulty
-source: https://www.facebook.com/groups/apcs1/posts/1777107470383630/
 ---
 
 此頁面為 [[kaige|愷哥]] 所撰寫之 Facebook 貼文《APCS能有多難？看看自己同學就知道了》的知識摘要與導讀。
@@ -23,4 +18,4 @@ source: https://www.facebook.com/groups/apcs1/posts/1777107470383630/
 ### 知識關聯
 - 關聯人/組織：[[kaige|愷哥]]
 - 關聯概念：[[apcs|APCS]]、[[apcs-level-3|實作三級]]
-- 原始資料：[raw 檔案](file:///D:/Jeff/myStudy/OBSD/APCS/wiki/raw/APCS能有多難？看看自己同學就知道了.md)
+- 原始資料：[[raw/APCS能有多難？看看自己同學就知道了|raw 檔案]]

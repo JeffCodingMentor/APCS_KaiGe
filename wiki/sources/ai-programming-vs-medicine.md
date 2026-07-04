@@ -2,11 +2,6 @@
 title: AI會寫程式了，讀資工不如讀醫科？
 created: '2026-07-04'
 updated: '2026-07-04'
-tags:
-  - source
-  - ai-impact
-  - cs-vs-medicine
-source: https://www.apcs.cc/2025/05/ai.html
 ---
 
 此頁面為 [[kaige|愷哥]] 所撰寫之網誌文章《AI會寫程式了，讀資工不如讀醫科？》的知識摘要與導讀。
@@ -18,4 +13,4 @@ source: https://www.apcs.cc/2025/05/ai.html
 
 ### 知識關聯
 - 關聯人/組織：[[kaige|愷哥]]
-- 原始資料：[raw 檔案](file:///D:/Jeff/myStudy/OBSD/APCS/wiki/raw/AI會寫程式了，讀資工不如讀醫科？.md)
+- 原始資料：[[raw/AI會寫程式了，讀資工不如讀醫科？|raw 檔案]]

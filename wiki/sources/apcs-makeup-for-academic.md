@@ -2,11 +2,6 @@
 title: 想要報資訊相關科系？學測不夠，APCS來湊！
 created: '2026-07-04'
 updated: '2026-07-04'
-tags:
-  - source
-  - apcs-admission
-  - academic-makeup
-source: https://www.apcs.cc/2025/12/apcs_24.html
 ---
 
 此頁面為 [[kaige|愷哥]] 所撰寫之網誌文章《想要報資訊相關科系？學測不夠，APCS來湊！》的知識摘要與導讀。
@@ -21,4 +16,4 @@ source: https://www.apcs.cc/2025/12/apcs_24.html
 ### 知識關聯
 - 關聯人/組織：[[kaige|愷哥]]
 - 關聯概念：[[apcs|APCS]]、[[apcs-level-3|實作三級]]
-- 原始資料：[raw 檔案](file:///D:/Jeff/myStudy/OBSD/APCS/wiki/raw/想要報資訊相關科系？學測不夠，APCS來湊！.md)
+- 原始資料：[[raw/想要報資訊相關科系？學測不夠，APCS來湊！|raw 檔案]]

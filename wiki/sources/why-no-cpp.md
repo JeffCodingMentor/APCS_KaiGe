@@ -2,11 +2,6 @@
 title: 為什麼我不教C++？學Python考APCS更有利
 created: '2026-07-04'
 updated: '2026-07-04'
-tags:
-  - source
-  - python-vs-cpp
-  - learning-efficiency
-source: https://www.facebook.com/groups/apcs1/posts/1778099703617740/
 ---
 
 此頁面為 [[kaige|愷哥]] 所撰寫之 Facebook 貼文《為什麼我不教C++？學Python考APCS更有利》的知識摘要與導讀。
@@ -19,4 +14,4 @@ source: https://www.facebook.com/groups/apcs1/posts/1778099703617740/
 ### 知識關聯
 - 關聯人/組織：[[kaige|愷哥]]
 - 關聯概念：[[python-vs-cpp|Python 與 C++ 的選擇]]、[[apcs-level-3|實作三級]]
-- 原始資料：[raw 檔案](file:///D:/Jeff/myStudy/OBSD/APCS/wiki/raw/為什麼我不教C++？學Python考APCS更有利.md)
+- 原始資料：[[raw/為什麼我不教C++？學Python考APCS更有利|raw 檔案]]

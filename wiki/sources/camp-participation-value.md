@@ -2,11 +2,6 @@
 title: 參加營隊很重要？從數據的角度來看學習歷程
 created: '2026-07-04'
 updated: '2026-07-04'
-tags:
-  - source
-  - camp-value
-  - portfolio-guide
-source: https://www.facebook.com/share/p/18d4jATHUp/
 ---
 
 此頁面為 [[kaige|愷哥]] 所撰寫之網誌文章《參加營隊很重要？從數據的角度來看學習歷程》的知識摘要與導讀。
@@ -22,4 +17,4 @@ source: https://www.facebook.com/share/p/18d4jATHUp/
 ### 知識關聯
 - 關聯人/組織：[[kaige|愷哥]]
 - 關聯概念：[[learning-portfolio|學習歷程]]、[[college-admissions|個人申請]]
-- 原始資料：[raw 檔案](file:///D:/Jeff/myStudy/OBSD/APCS/wiki/raw/參加營隊很重要？從數據的角度來看學習歷程.md)
+- 原始資料：[[raw/參加營隊很重要？從數據的角度來看學習歷程|raw 檔案]]

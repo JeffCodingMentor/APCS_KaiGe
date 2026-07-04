@@ -2,11 +2,6 @@
 title: 升大學電資科系有後門? APCS超額篩選!
 created: '2026-07-04'
 updated: '2026-07-04'
-tags:
-  - source
-  - apcs-over-screening
-  - college-admissions
-source: https://www.facebook.com/share/p/1C9EiQH1bU
 ---
 
 此頁面為 [[kaige|愷哥]] 所撰寫之臉書文章《升大學電資科系有後門? APCS超額篩選!》的知識摘要與導讀。
@@ -22,4 +17,4 @@ source: https://www.facebook.com/share/p/1C9EiQH1bU
 ### 知識關聯
 - 關聯人/組織：[[kaige|愷哥]]
 - 關聯概念：[[apcs|APCS]]、[[apcs-level-3|實作三級]]、[[college-admissions|大學多元入學管道]]
-- 原始資料：[raw 檔案](file:///D:/Jeff/myStudy/OBSD/APCS/wiki/raw/高中生APCS程式教育%20升大學電資科系有後門%20Facebook.md)
+- 原始資料：[[raw/高中生APCS程式教育 升大學電資科系有後門 Facebook|raw 檔案]]

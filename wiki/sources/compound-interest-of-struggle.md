@@ -2,11 +2,6 @@
 title: 吃苦的複利效應，升學路上多努力一點很划算
 created: '2026-07-04'
 updated: '2026-07-04'
-tags:
-  - source
-  - motivation
-  - compound-interest
-source: https://www.apcs.cc/2025/01/blog-post_63.html
 ---
 
 此頁面為 [[kaige|愷哥]] 所撰寫之網誌文章《吃苦的複利效應，升學路上多努力一點很划算》的知識摘要與導讀。
@@ -17,4 +12,4 @@ source: https://www.apcs.cc/2025/01/blog-post_63.html
 
 ### 知識關聯
 - 關聯人/組織：[[kaige|愷哥]]
-- 原始資料：[raw 檔案](file:///D:/Jeff/myStudy/OBSD/APCS/wiki/raw/吃苦的複利效應，升學路上多努力一點很划算.md)
+- 原始資料：[[raw/吃苦的複利效應，升學路上多努力一點很划算|raw 檔案]]

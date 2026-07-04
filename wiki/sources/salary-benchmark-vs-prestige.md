@@ -2,11 +2,6 @@
 title: 學測後標待遇勝過頂標？該選系還是選校？
 created: '2026-07-04'
 updated: '2026-07-04'
-tags:
-  - source
-  - salary-benchmark
-  - college-choice
-source: https://www.apcs.cc/2025/01/blog-post_11.html
 ---
 
 此頁面為 [[kaige|愷哥]] 所撰寫之網誌文章《學測後標待遇勝過頂標？該選系還是選校？》的知識摘要與導讀。
@@ -19,4 +14,4 @@ source: https://www.apcs.cc/2025/01/blog-post_11.html
 ### 知識關聯
 - 關聯人/組織：[[kaige|愷哥]]
 - 關聯概念：[[major-over-school|選系不選校]]
-- 原始資料：[raw 檔案](file:///D:/Jeff/myStudy/OBSD/APCS/wiki/raw/學測後標待遇勝過頂標？該選系還是選校？.md)
+- 原始資料：[[raw/學測後標待遇勝過頂標？該選系還是選校？|raw 檔案]]

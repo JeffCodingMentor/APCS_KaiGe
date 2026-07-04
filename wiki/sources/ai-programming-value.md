@@ -2,11 +2,6 @@
 title: AI時代學程式無用？剛好相反，不學可惜！
 created: '2026-07-04'
 updated: '2026-07-04'
-tags:
-  - source
-  - ai-collaboration
-  - learning-mindset
-source: https://www.apcs.cc/2026/06/ai.html
 ---
 
 此頁面為 [[kaige|愷哥]] 所撰寫之網誌文章《AI時代學程式無用？剛好相反，不學可惜！》的知識摘要與導讀。
@@ -17,4 +12,4 @@ source: https://www.apcs.cc/2026/06/ai.html
 
 ### 知識關聯
 - 關聯人/組織：[[kaige|愷哥]]
-- 原始資料：[raw 檔案](file:///D:/Jeff/myStudy/OBSD/APCS/wiki/raw/AI時代學程式無用？剛好相反，不學可惜！.md)
+- 原始資料：[[raw/AI時代學程式無用？剛好相反，不學可惜！|raw 檔案]]

@@ -2,11 +2,6 @@
 title: 這次的APCS成績看比例蠻慘烈的，實作三級以上只有約20％
 created: '2026-07-04'
 updated: '2026-07-04'
-tags:
-  - source
-  - apcs-stats
-  - course-outcome
-source: https://www.facebook.com/share/p/1DWQBtaP1X/
 ---
 
 此頁面為 [[kaige|愷哥]] 所撰寫之網誌文章《這次的APCS成績看比例蠻慘烈的，實作三級以上只有約20％》的知識摘要與導讀。
@@ -19,4 +14,4 @@ source: https://www.facebook.com/share/p/1DWQBtaP1X/
 ### 知識關聯
 - 關聯人/組織：[[kaige|愷哥]]
 - 關聯概念：[[apcs|APCS]]、[[apcs-level-3|實作三級]]
-- 原始資料：[raw 檔案](file:///D:/Jeff/myStudy/OBSD/APCS/wiki/raw/這次的APCS成績看比例蠻慘烈的，實作三級以上只有約20％.md)
+- 原始資料：[[raw/這次的APCS成績看比例蠻慘烈的，實作三級以上只有約20％|raw 檔案]]

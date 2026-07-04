@@ -2,11 +2,6 @@
 title: 輕鬆上台科北科，「APCS超額篩選」高中高職都適用！
 created: '2026-07-04'
 updated: '2026-07-04'
-tags:
-  - source
-  - apcs-over-screening
-  - college-admissions
-source: https://www.apcs.cc/2026/03/apcs.html
 ---
 
 此頁面為 [[kaige|愷哥]] 所撰寫之網誌文章《輕鬆上台科北科，「APCS超額篩選」高中高職都適用！》的知識摘要與導讀。
@@ -18,4 +13,4 @@ source: https://www.apcs.cc/2026/03/apcs.html
 ### 知識關聯
 - 關聯人/組織：[[kaige|愷哥]]
 - 關聯概念：[[apcs|APCS]]、[[apcs-level-3|實作三級]]、[[college-admissions|大學多元入學管道]]
-- 原始資料：[raw 檔案](file:///D:/Jeff/myStudy/OBSD/APCS/wiki/raw/輕鬆上台科北科，「APCS超額篩選」高中高職都適用！.md)
+- 原始資料：[[raw/輕鬆上台科北科，「APCS超額篩選」高中高職都適用！|raw 檔案]]

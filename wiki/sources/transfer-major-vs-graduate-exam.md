@@ -2,11 +2,6 @@
 title: 頂大冷門拚轉系與後段電資拚洗研，哪條路更容易？
 created: '2026-07-04'
 updated: '2026-07-04'
-tags:
-  - source
-  - college-choice
-  - graduate-school
-source: https://www.apcs.cc/2025/02/vs.html
 ---
 
 此頁面為 [[kaige|愷哥]] 所撰寫之網誌文章《頂大冷門拚轉系與後段電資拚洗研，哪條路更容易？》的知識摘要與導讀。
@@ -19,4 +14,4 @@ source: https://www.apcs.cc/2025/02/vs.html
 ### 知識關聯
 - 關聯人/組織：[[kaige|愷哥]]
 - 關聯概念：[[major-over-school|選系不選校]]
-- 原始資料：[raw 檔案](file:///D:/Jeff/myStudy/OBSD/APCS/wiki/raw/頂大冷門拚轉系與後段電資拚洗研，哪條路更容易？.md)
+- 原始資料：[[raw/頂大冷門拚轉系與後段電資拚洗研，哪條路更容易？|raw 檔案]]
