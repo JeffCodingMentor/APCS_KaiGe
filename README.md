@@ -16,10 +16,8 @@
 ## 📂 專案目錄結構
 
 ```text
-├── .agents/                    # AI Agent 技能配置與自動化腳本
-│   └── skills/fb-to-mkdn/      # FB 貼文自動化擷取技能 (Python)
 ├── wiki/                       # 知識庫核心目錄 (Obsidian 儲存庫根目錄)
-│   ├── .obsidian/              # Obsidian 設定檔與外掛
+│   ├── .obsidian/              # Obsidian 設定檔與外掛 (排除 workspace.json)
 │   ├── index.md                # 知識庫主索引（由 CLI 自動更新維護）
 │   ├── raw/                    # 原始貼文存檔目錄 (貼文 immutable 原文)
 │   │   └── assets/             # 貼文附隨之高解析度原圖與檔案
