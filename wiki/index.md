@@ -1,10 +1,10 @@
 # Index
 
 ## Sources
+- [[wiki/sources/high-school-summer-plan.md]] — 準高中生該怎麼安排暑假？
 - [[wiki/sources/apcs-pass-rate-analysis-2026.md]] — 這次的APCS成績看比例蠻慘烈的，實作三級以上只有約20％
 - [[wiki/sources/camp-participation-value.md]] — 參加營隊很重要？從數據的角度來看學習歷程
 - [[wiki/sources/portfolio-efficiency-strategy.md]] — 如何一魚多吃的準備學習歷程？
-- [[wiki/sources/high-school-summer-plan.md]] — 準高中生該怎麼安排暑假?
 - [[wiki/sources/apcs-excess-screening-backdoor.md]] — 升大學電資科系有後門? APCS超額篩選!
 - [[wiki/sources/high-school-major-exploration.md]] — 高中生探索哪些科系最有利？
 - [[wiki/sources/middle-school-programming-guide.md]] — 國中生該如何學程式？給家長的具體建議

@@ -1,15 +1,15 @@
 ---
-title: 準高中生該怎麼安排暑假?
+title: 準高中生該怎麼安排暑假？
 created: '2026-07-04'
 updated: '2026-07-04'
 tags:
   - source
   - summer-plan
   - freshman-guide
-source: https://www.facebook.com/share/p/1JqCUWPt5X/
+source: https://www.facebook.com/share/p/1D2iqo4AJ5/
 ---
 
-此頁面為 [[kaige|愷哥]] 所撰寫之臉書文章《準高中生該怎麼安排暑假?》的知識摘要與導讀。
+此頁面為 [[kaige|愷哥]] 所撰寫之臉書文章《準高中生該怎麼安排暑假？》的知識摘要與導讀。
 
 ### 貼文核心論點
 - **學科高分非唯一保證**：在108課綱及個人申請佔7成的制度下，一階看學測，二階甄試（比適性揚才）淘汰率高達7成，只會讀書升學上較吃虧。
